@@ -13,6 +13,7 @@ A **food image classifier** trained on the [Food-41 dataset](https://www.kaggle.
 
 ## Model
 > models > food_mobilenetv2_final.keras (final trained model file)
+
 > models > labels.txt (Shows the total classes in images)
 
 ---
