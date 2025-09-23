@@ -1,7 +1,8 @@
 # Food Image Analyzer 🍽️
 
-Welcome to Food Image Analyzer! An easy-to-use web application that helps you identify food items from images using artificial intelligence.
-
+Food Image Analyzer is a machine learning project where I trained a MobileNetV2 model on the Food-41 dataset
+ to classify over 100 types of food. This easy-to-use web application uses FastAPI to serve the model, allowing users to upload images and get predictions with confidence scores. The project demonstrates end-to-end ML workflow, from dataset preprocessing and model training to API deployment.
+ 
 ![App Screenshot](./imageUploader.png)
 
 ## What Can You Do With This App? 🤔
