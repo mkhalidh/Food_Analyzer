@@ -1,0 +1,171 @@
+.container {
+  background-color: var(--white);
+  text-align: center;
+  padding: 3em 2em;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.container > svg {
+  fill: #219653;
+  width: 3rem;
+  height: 3rem;
+  margin: 1em auto;
+}
+
+.container h1 {
+  color: var(--darkGrey);
+  font-size: 1.5rem;
+  margin-bottom: .5em;
+}
+
+.imgContainer {
+  height: max(45vh, 20rem);
+  width: 100%;
+  max-width: 375px;
+  max-height: 500px;
+  margin: 0 auto 2rem;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+} .imgContainer img{
+  object-fit: cover;
+  max-height: 100%;
+  border-radius: 12px;
+}
+
+.copyLinkContainer {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .5em;
+  padding-left: .75em;
+  border: 1px solid #e0e0e0;
+  background-color: #f6f8fb;
+  font-size: .8rem;
+  border-radius: 8px;
+}.copyLinkContainer p{
+  width: 75%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}.copyLinkContainer button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20%;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  padding: .75em 0;
+  color: var(--white);
+}.copyLinkContainer button:hover, .copyLinkContainer button:focus{
+  opacity: 80%;
+} .copyLinkContainer svg{
+  width: 1rem;
+  height: 1rem;
+}
+
+.copyBtn{
+  background-color: var(--deepBlue);
+} 
+.btnCopied{
+  background-color: #219653;
+}
+
+.predictionContainer {
+  width: 100%;
+  max-width: 420px;
+  margin: 2rem auto 0;
+}
+
+.predictionCard {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.predictionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.foodIcon {
+  color: #219653;
+  width: 2rem;
+  height: 2rem;
+}
+
+.predictionCard h2 {
+  color: var(--darkGrey);
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.predictionInfo {
+  background: #f6f8fb;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.predictionItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+}
+
+.predictionItem:first-child {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.label {
+  color: var(--darkGrey);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.value {
+  color: var(--deepBlue);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.loadingSpinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f6f8fb;
+  border-top: 3px solid var(--deepBlue);
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  animation: spin 1s linear infinite;
+}
+
+.loadingText {
+  color: var(--darkGrey);
+  font-size: 0.9rem;
+}
+
+.errorCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: #ff4444;
+  padding: 1.5rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
